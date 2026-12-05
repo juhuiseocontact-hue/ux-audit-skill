@@ -37,6 +37,7 @@ Vocabulary
 | **Report date** | [YYYY-MM-DD] |
 | **Prepared by** | Claude: AI-assisted heuristic evaluation (single evaluator) |
 | **Requested by** | [Name / team, if known; otherwise remove row] |
+| **Evaluation mode** | [Figma Design File Audit / Claude Design Audit / Live Website Audit / Combined (list) / Screenshots / Description] |
 | **Evidence reviewed** | [e.g., "8 static screenshots, desktop 1440 px" / "Live prototype at [URL], inspected in a browser" / "Local files in `src/`"] |
 
 ---
@@ -117,6 +118,7 @@ Findings are rated on Jakob Nielsen's original 0–4 severity scale, weighing **
 Severity reflects effect on users, not how visually prominent an issue is.
 
 ### Evidence and inspection approach
+- **Evaluation mode and access level:** [e.g., "Figma Design File Audit, F3: direct file access via Figma integration (layers, components, styles; prototype connections not returned)" / "Live Website Audit, W2: browser inspection" / "Claude Design Audit, C1: screenshots only"]
 - **Inspection capability used:** [State exactly, e.g., "Static screenshots reviewed; no interaction possible." / "Live site inspected in a browser: navigated Home → Product → Cart; submitted the sign-up form with an invalid email."]
 - **Process:** A first pass to understand each task flow, then a second pass checking each step against all 10 heuristics, including looking for missing elements. Candidate issues were filtered for false positives and duplicates, then rated.
 - **Finding classification:**
@@ -199,6 +201,11 @@ One problem per finding. Order matches section 4.
      From screenshots: write "appears low contrast — verify against WCAG"; never state ratios or pass/fail unless computed from actual colour values.
      Responsive: only viewports actually reviewed. If none, write "None observed in the evidence provided." -->
 - [Observation · location · suggested check]
+
+### Design-system & implementation notes
+<!-- Optional subsection. Design-craft or implementation observations WITHOUT a demonstrated user impact: detached components, hard-coded values, token deviations, minor spacing or alignment drift, design-vs-build differences that don't affect users, functional defects outside the scoped tasks.
+     No severity; not counted in section 6. If an item does affect users, it belongs in section 5 as a finding instead. -->
+- [Observation · location · suggestion] <!-- or "None" -->
 
 ---
 
