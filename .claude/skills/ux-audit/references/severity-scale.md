@@ -100,7 +100,7 @@ Raise severity **only with a stated reason** when the problem plausibly threaten
    - High frequency on a core path + persistent → move up one level within the ceiling.
    - Low frequency / edge path / one-time → move down one level.
 4. **Consider market impact** only with an explicit reason.
-5. **Record the reasoning** for each factor, so a reviewer can disagree with the reasoning, not just the number.
+5. **Record the reasoning** for each factor in the finding, so a reviewer can disagree with the reasoning, not just the number.
 6. **State confidence** (High / Medium / Low) and any assumptions.
 
 > This step-by-step procedure is a practical aid for consistency. **It is not part of Nielsen's framework.**
